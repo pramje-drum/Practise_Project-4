@@ -2,3 +2,4 @@
 - starting html
 - completed the basic html structure
 - adding the css to the html
+- now will make hte js for the project
