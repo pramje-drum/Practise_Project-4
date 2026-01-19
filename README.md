@@ -1,2 +1,4 @@
 - counter project
 - starting html
+- completed the basic html structure
+- adding the css to the html
